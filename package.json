@@ -3,7 +3,7 @@
   "version": "1.1.2",
   "description": "Personal Overleaf clone that should work",
   "main": "main.js",
-  "author": "Joshua D the Greatest",
+  "author": "Joshua D",
 
   "scripts": {
 
